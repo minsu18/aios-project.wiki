@@ -1,4 +1,3 @@
-Welcome to the aios-project wiki!
 # AIOS — AI-Native Operating System
 
 AIOS is an operating system that runs **only with AI**. No traditional apps — AI directly controls all device functions.
@@ -17,3 +16,17 @@ AIOS is an operating system that runs **only with AI**. No traditional apps — 
 ```bash
 git clone https://github.com/minsu18/aios-project.git
 cd aios-project/prototype && npm install && npm run demo
+```
+
+## Wiki Pages
+
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [Roadmap](Roadmap)
+- [Skill Creation](Skill-Creation)
+- [Inference Backends](Inference-Backends)
+- [Offline & On-Device](Offline-and-On-Device)
+
+## Status
+
+Not yet validated on physical hardware. Aligns with all-AI device development.
